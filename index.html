@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,12 +19,75 @@
 
         .header { position: fixed; top: 0; left: 0; right: 6px; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); z-index: 100; padding: 16px 0; border-bottom: 1px solid #E8E8E8; }
         .header .container { display: flex; justify-content: space-between; align-items: center; }
+        .header-right { display: flex; align-items: center; gap: 12px; }
         .header-logo { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; background: linear-gradient(135deg, #11ACCD 0%, #7FC06D 50%, #C5CA31 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
         .header-nav { display: flex; gap: 28px; }
         .header-nav a { color: #555; text-decoration: none; font-size: 14px; font-weight: 600; transition: color .2s; text-transform: uppercase; letter-spacing: 0.5px; }
         .header-nav a:hover { color: #C5CA31; }
         .burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
         .burger span { width: 24px; height: 2px; background: #231F20; border-radius: 2px; transition: .3s; }
+
+        /* Theme Toggle */
+        .theme-toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; background: none; border: none; padding: 4px; margin-left: 16px; }
+        .theme-toggle .toggle-track { width: 44px; height: 24px; background: #E8E8E8; border-radius: 12px; position: relative; transition: background .3s; }
+        .theme-toggle .toggle-thumb { width: 20px; height: 20px; background: #fff; border-radius: 50%; position: absolute; top: 2px; left: 2px; transition: transform .3s; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+        [data-theme="dark"] .theme-toggle .toggle-track { background: #C5CA31; }
+        [data-theme="dark"] .theme-toggle .toggle-thumb { transform: translateX(20px); }
+        .theme-toggle .toggle-icon { font-size: 14px; line-height: 1; }
+
+        /* Dark Theme Overrides */
+        [data-theme="dark"] body { color: #e1e4e8; background: #0f1117; }
+        [data-theme="dark"] .brand-stripe { background: #7FC06D; }
+        [data-theme="dark"] .header { background: rgba(15,17,23,.92); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(255,255,255,.08); }
+        [data-theme="dark"] .header-nav a { color: #a0a6b4; }
+        [data-theme="dark"] .header-nav a:hover { color: #7FC06D; }
+        [data-theme="dark"] .burger span { background: #e1e4e8; }
+        [data-theme="dark"] .hero { background: linear-gradient(135deg, #0f1117 0%, #131a1a 50%, #0f1117 100%); color: #e1e4e8; }
+        [data-theme="dark"] .hero .hero-bg::after { background: linear-gradient(135deg, rgba(15,17,23,.78) 0%, rgba(15,17,23,.75) 100%); }
+        [data-theme="dark"] .hero .subtitle { color: #a0a6b4; }
+        [data-theme="dark"] .hero-btn-outline { color: #e1e4e8; border-color: rgba(255,255,255,.15); }
+        [data-theme="dark"] .hero-btn-outline:hover { background: rgba(127,192,109,.2); color: #7FC06D; }
+        [data-theme="dark"] .section-gradient { background: rgba(255,255,255,.02) !important; }
+        [data-theme="dark"] .section-title { color: #e1e4e8; }
+        [data-theme="dark"] .about { background: #0f1117; }
+        [data-theme="dark"] .about-text p { color: #a0a6b4; }
+        [data-theme="dark"] .dir-card { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .dir-card:hover { border-color: rgba(127,192,109,.3); }
+        [data-theme="dark"] .dir-card p { color: #a0a6b4; }
+        [data-theme="dark"] .cluster-stat-item { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .methodology { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .methodology-step { background: rgba(255,255,255,.04); }
+        [data-theme="dark"] .methodology-step p { color: #a0a6b4; }
+        [data-theme="dark"] .doc-tpl { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .doc-tpl p { color: #a0a6b4; }
+        [data-theme="dark"] .benefit-card { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .benefit-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.3); transform: translateY(-3px); }
+        [data-theme="dark"] .benefit-card h4 { color: #7FC06D; }
+        [data-theme="dark"] .benefit-card p { color: #a0a6b4; }
+        [data-theme="dark"] .loan-advantages p { color: #a0a6b4; }
+        [data-theme="dark"] .loan-card { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .loan-card.featured { border-color: rgba(127,192,109,.25); background: rgba(127,192,109,.06); }
+        [data-theme="dark"] .loan-card h4 { color: #e1e4e8; }
+        [data-theme="dark"] .loan-card .loan-detail { color: #7FC06D; }
+        [data-theme="dark"] .loan-card .loan-rate { color: #7FC06D; }
+        [data-theme="dark"] .loan-desc { color: #a0a6b4; }
+        [data-theme="dark"] .fund-doc-item { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .form-section { background: #0f1117; }
+        [data-theme="dark"] .form-wrap input, [data-theme="dark"] .form-wrap textarea, [data-theme="dark"] .form-wrap select { background: rgba(255,255,255,.04); color: #e1e4e8; border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .form-wrap select option { background: #0f1117; color: #e1e4e8; }
+        [data-theme="dark"] .contact { background: rgba(255,255,255,.02); }
+        [data-theme="dark"] .doc-templates .doc-tpl { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+        [data-theme="dark"] .doc-templates .doc-tpl p { color: #a0a6b4; }
+        [data-theme="dark"] #clusters p { color: #a0a6b4; }
+        [data-theme="dark"] #loans .loan-advantages p { color: #a0a6b4; }
+        [data-theme="dark"] .footer { background: rgba(255,255,255,.02); border-top: 1px solid rgba(255,255,255,.08); }
+        [data-theme="dark"] h3[style*="color:#11ACCD"] { color: #11ACCD }
+        [data-theme="dark"] h2 span { color: #7FC06D; background: none; -webkit-text-fill-color: #7FC06D; }
+        [data-theme="dark"] .contact-item .val { color: #e1e4e8; }
+        [data-theme="dark"] .contact-item .label { color: #8892a4; }
+        [data-theme="dark"] .cluster-stat-item .num { color: #7FC06D; }
+        [data-theme="dark"] .cluster-stat-item .label { color: #8892a4; }
+        [data-theme="dark"] .header-nav.open { background: rgba(15,17,23,.98); box-shadow: 0 4px 12px rgba(0,0,0,.3); }
 
         .hero { padding: 140px 0 80px; background: linear-gradient(135deg, #F8F9FC 0%, #F0F4E8 50%, #F8F9FC 100%); color: #231F20; text-align: center; position: relative; overflow: hidden; }
         .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #11ACCD, #7FC06D, #C5CA31); z-index: 2; }
@@ -167,16 +230,23 @@
 <header class="header">
     <div class="container">
         <div class="header-logo">ФРП Омской области</div>
-        <nav class="header-nav" id="nav">
-            <a href="#about">О фонде</a>
-            <a href="#clusters">Кластеры</a>
-            <a href="#loans">Займы</a>
-            <a href="#docs">Документы</a>
-            <a href="#contact">Контакты</a>
-        </nav>
-        <button class="burger" id="burger" aria-label="Меню">
-            <span></span><span></span><span></span>
-        </button>
+        <div class="header-right">
+            <nav class="header-nav" id="nav">
+                <a href="#about">О фонде</a>
+                <a href="#clusters">Кластеры</a>
+                <a href="#loans">Займы</a>
+                <a href="#docs">Документы</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="toggle-icon">☀️</span>
+                <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                <span class="toggle-icon">🌙</span>
+            </button>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </div>
 </header>
 
@@ -500,6 +570,16 @@
             subject.value = map[purpose.value] || 'Заявка в Фонд';
         });
     }
+
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const saved = localStorage.getItem('theme') || 'light';
+    html.setAttribute('data-theme', saved);
+    themeToggle.addEventListener('click', () => {
+        const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        html.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+    });
 </script>
 
 </body>
