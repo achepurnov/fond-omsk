@@ -14,7 +14,9 @@
 <meta property="og:image" content="https://achepurnov.github.io/fond-omsk/hero-bg.jpg">
 <meta property="og:image:alt" content="Промышленное производство Омской области">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%235A9A4E'/><text x='16' y='23' text-anchor='middle' font-size='19' font-weight='bold' fill='%23fff'>Ф</text></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -88,6 +90,14 @@ section[id],main[id]{scroll-margin-top:84px}
 .logo-text{display:flex;flex-direction:column;line-height:1.1}
 .logo-text b{font-size:16px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
 .logo-text span{font-size:11.5px;color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.logo-img{display:block;height:48px;width:auto}
+.logo-img--dark,.logo-img--cl,.logo-img--cd{display:none}
+[data-theme="dark"] .logo-img--light{display:none}
+[data-theme="dark"] .logo-img--dark{display:block}
+.footer .logo-img{height:40px}
+.footer .logo-img--cl,.footer .logo-img--cd{display:none}
+.footer .logo-img--light{display:none}
+.footer .logo-img--dark{display:block}
 .nav{display:flex;gap:24px;margin-left:auto}
 .nav a{font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;color:var(--ink-2);padding:6px 0;position:relative;white-space:nowrap}
 .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--green);transition:right .25s var(--ease)}
@@ -341,8 +351,12 @@ section[id],main[id]{scroll-margin-top:84px}
   .form-wrap{grid-template-columns:1fr;gap:32px}
   .contacts{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr 1fr}
+  .logo-img{height:40px}
+  .nav{gap:16px}
+  .nav a{font-size:12.5px;letter-spacing:.04em}
+  .header .btn--primary{padding:11px 16px;font-size:14px}
 }
-@media (max-width:820px){
+@media (max-width:920px){
   .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 24px 18px;box-shadow:var(--shadow-lg)}
   .nav.open{display:flex}
   .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
@@ -352,8 +366,7 @@ section[id],main[id]{scroll-margin-top:84px}
   .logo{min-width:0}
   .header-actions{margin-left:auto;gap:6px}
   .header .btn--primary{display:none}
-  .logo-text b{font-size:15px;white-space:normal}
-  .logo-text span{font-size:10.5px}
+  .logo-img{height:40px}
   .header .icon-btn{width:38px;height:38px}
   .section{padding:72px 0}
   .hero{padding-top:96px}
@@ -361,9 +374,14 @@ section[id],main[id]{scroll-margin-top:84px}
   body{padding-bottom:70px}
 }
 @media (max-width:640px){
-  .logo-text span{display:none}
-  .logo-text b{font-size:14.5px;line-height:1.2}
-  .logo-mark{width:34px;height:34px;font-size:17px}
+  .logo-img--light,.logo-img--dark,[data-theme="dark"] .logo-img--dark{display:none}
+  .logo-img--cl{display:block}
+  [data-theme="dark"] .logo-img--cl{display:none}
+  [data-theme="dark"] .logo-img--cd{display:block}
+  .logo-img{height:38px}
+  .footer .logo-img--cl,.footer .logo-img--cd{display:none}
+  .footer .logo-img--light{display:none}
+  .footer .logo-img--dark{display:block}
   body{font-size:16.5px}
   .container{padding:0 18px}
   .stats{grid-template-columns:repeat(2,1fr)}
@@ -404,8 +422,10 @@ section[id],main[id]{scroll-margin-top:84px}
 <header class="header">
   <div class="container header-inner">
     <a class="logo" href="#top" aria-label="Фонд развития промышленности Омской области — на главную">
-      <span class="logo-mark" aria-hidden="true">Ф</span>
-      <span class="logo-text"><b>ФРП Омской области</b><span>Фонд развития промышленности</span></span>
+      <img class="logo-img logo-img--light" src="logo.png" alt="ФРП Омской области" width="775" height="133">
+      <img class="logo-img logo-img--dark" src="logo-dark.png" alt="" aria-hidden="true" width="775" height="133">
+      <img class="logo-img logo-img--cl" src="logo-compact.png" alt="" aria-hidden="true" width="479" height="133">
+      <img class="logo-img logo-img--cd" src="logo-compact-dark.png" alt="" aria-hidden="true" width="479" height="133">
     </a>
     <nav class="nav" id="nav" aria-label="Основная навигация">
       <a href="#about">О фонде</a>
@@ -810,8 +830,10 @@ section[id],main[id]{scroll-margin-top:84px}
     <div class="footer-grid">
       <div>
         <a class="logo" href="#top">
-          <span class="logo-mark" aria-hidden="true">Ф</span>
-          <span class="logo-text"><b>ФРП Омской области</b><span>Фонд развития промышленности</span></span>
+          <img class="logo-img logo-img--light" src="logo.png" alt="ФРП Омской области" width="775" height="133">
+          <img class="logo-img logo-img--dark" src="logo-dark.png" alt="" aria-hidden="true" width="775" height="133">
+          <img class="logo-img logo-img--cl" src="logo-compact.png" alt="" aria-hidden="true" width="479" height="133">
+          <img class="logo-img logo-img--cd" src="logo-compact-dark.png" alt="" aria-hidden="true" width="479" height="133">
         </a>
         <p>Содействие развитию промышленного потенциала, поддержка кластерных инициатив и импортозамещающих проектов Омской области.</p>
       </div>
