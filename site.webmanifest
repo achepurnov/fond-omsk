@@ -1,0 +1,14 @@
+{
+  "name": "Фонд развития промышленности Омской области",
+  "short_name": "ФРП Омск",
+  "description": "Промышленные кластеры и льготные займы для предприятий Омской области",
+  "lang": "ru",
+  "start_url": "/fond-omsk/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#5A9A4E",
+  "icons": [
+    { "src": "favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

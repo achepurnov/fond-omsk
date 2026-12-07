@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /fond-omsk/preview.html
+Disallow: /fond-omsk/v2.html
+Disallow: /fond-omsk/v3.html
+
+Sitemap: https://achepurnov.github.io/fond-omsk/sitemap.xml

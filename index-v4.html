@@ -5,21 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Фонд развития промышленности Омской области</title>
 <meta name="description" content="Фонд развития промышленности Омской области: промышленные кластеры региона и льготное заёмное финансирование предприятий по ставкам от 1% до 5% годовых.">
-<link rel="canonical" href="https://achepurnov.github.io/fond-omsk/">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://achepurnov.github.io/fond-omsk/index-v4.html">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta name="theme-color" content="#5A9A4E">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ФРП Омской области">
 <meta property="og:title" content="Фонд развития промышленности Омской области">
 <meta property="og:description" content="Промышленные кластеры и льготные займы для предприятий Омской области: ставки от 1% до 5%, суммы до 1 млрд ₽, срок до 5 лет.">
-<meta property="og:url" content="https://achepurnov.github.io/fond-omsk/">
-<meta property="og:image" content="https://achepurnov.github.io/fond-omsk/hero-bg.jpg">
-<meta property="og:image:alt" content="Промышленное производство Омской области">
+<meta property="og:url" content="https://achepurnov.github.io/fond-omsk/index-v4.html">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://achepurnov.github.io/fond-omsk/og-image-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="ФРП Омской области — льготные займы и промышленные кластеры">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ФРП Омской области — льготные займы от 1% и кластеры">
+<meta name="twitter:description" content="Займы для промышленных предприятий Омской области: ставки от 1% до 5%, суммы до 1 млрд ₽, срок до 5 лет.">
+<meta name="twitter:image" content="https://achepurnov.github.io/fond-omsk/og-image-1200x630.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/manrope-cyrillic.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/manrope-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <script>try{document.documentElement.className+=" js";var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.className+=" js"}</script>
 <style>
 :root{
@@ -90,14 +104,9 @@ section[id],main[id]{scroll-margin-top:84px}
 .logo-text{display:flex;flex-direction:column;line-height:1.1}
 .logo-text b{font-size:16px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
 .logo-text span{font-size:11.5px;color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
-.logo-img{display:block;height:48px;width:auto}
-.logo-img--dark,.logo-img--cl,.logo-img--cd{display:none}
-[data-theme="dark"] .logo-img--light{display:none}
-[data-theme="dark"] .logo-img--dark{display:block}
-.footer .logo-img{height:40px}
-.footer .logo-img--cl,.footer .logo-img--cd{display:none}
-.footer .logo-img--light{display:none}
-.footer .logo-img--dark{display:block}
+.logo-visual{display:block;width:280px;height:48px;background:url("logo.webp") left center/contain no-repeat}
+[data-theme="dark"] .logo-visual{background-image:url("logo-dark.webp")}
+.footer .logo-visual{width:233px;height:40px;background-image:url("logo-dark.webp")}
 .nav{display:flex;gap:24px;margin-left:auto}
 .nav a{font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;color:var(--ink-2);padding:6px 0;position:relative;white-space:nowrap}
 .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--green);transition:right .25s var(--ease)}
@@ -112,7 +121,7 @@ section[id],main[id]{scroll-margin-top:84px}
 .btn--ghost:hover{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 4%,transparent)}
 .btn--dark{background:var(--ink);color:var(--bg)}
 .btn--dark:hover{background:var(--green-d);color:#fff}
-.icon-btn{width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line-2);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,background .2s}
+.icon-btn{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line-2);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,background .2s}
 .icon-btn:hover{border-color:var(--ink)}
 .icon-btn svg{width:18px;height:18px}
 [data-theme="light"] .icon-moon{display:none}
@@ -125,7 +134,8 @@ section[id],main[id]{scroll-margin-top:84px}
 
 /* ---------- hero ---------- */
 .hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(560px,84vh,780px);padding:120px 0 56px;color:#fff;overflow:hidden}
-.hero-bg{position:absolute;inset:0;z-index:-2;background:url("hero-bg.webp") center 35%/cover no-repeat,url("hero-bg.jpg") center 35%/cover no-repeat;transform:scale(1.02);animation:heroZoom 18s var(--ease) forwards}
+.hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-bg img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;transform:scale(1.02);animation:heroZoom 18s var(--ease) forwards}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,18,9,.62) 0%,rgba(12,18,9,.38) 34%,rgba(12,18,9,.78) 100%),linear-gradient(90deg,rgba(12,18,9,.72) 0%,rgba(12,18,9,.15) 62%,rgba(12,18,9,.35) 100%)}
 @keyframes heroZoom{from{transform:scale(1.02)}to{transform:scale(1.1)}}
 .hero .container{position:relative;z-index:1}
@@ -214,9 +224,10 @@ section[id],main[id]{scroll-margin-top:84px}
 .loan{position:relative;display:flex;flex-direction:column;padding:28px 26px 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
 .loan:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
 .loan--accent{border-color:color-mix(in srgb,var(--green) 45%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--green) 7%,var(--card)),var(--card) 60%)}
+[data-theme="dark"] .badge{background:#2F6B28;color:#fff}
 .badge{position:absolute;top:-13px;left:22px;padding:5px 12px;border-radius:99px;background:var(--green-d);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 6px 14px -6px rgba(62,122,53,.9)}
 .badge--olive{background:var(--olive);color:#1F2417}
-.loan h4{font-size:17px;line-height:1.28;min-height:2.6em;margin-bottom:14px}
+.loan h3{font-size:17px;line-height:1.28;min-height:2.6em;margin-bottom:14px;font-weight:800;letter-spacing:-.02em}
 .loan-rate{font-size:42px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--green-d)}
 [data-theme="dark"] .loan-rate{color:var(--olive)}
 .loan-detail{margin-top:8px;font-weight:700;font-size:14.5px}
@@ -228,7 +239,7 @@ section[id],main[id]{scroll-margin-top:84px}
 .news-card{display:flex;flex-direction:column;padding:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
 .news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--line-2)}
 .news-date{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px}
-.news-card h4{font-size:18px;line-height:1.3;margin-bottom:10px}
+.news-card h3{font-size:18px;line-height:1.3;margin-bottom:10px;font-weight:800;letter-spacing:-.02em}
 .news-card p{font-size:14.5px;color:var(--ink-2);margin-bottom:18px}
 .news-more{margin-top:auto;font-size:13.5px;font-weight:800;color:var(--green-d)}
 [data-theme="dark"] .dir-arrow,[data-theme="dark"] .news-more{color:var(--olive)}
@@ -249,7 +260,7 @@ section[id],main[id]{scroll-margin-top:84px}
 .doc-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .file{flex:0 0 40px;height:48px;border-radius:8px;display:grid;place-items:center;font-size:11px;font-weight:800;letter-spacing:.04em;background:color-mix(in srgb,var(--green) 12%,var(--card));color:var(--green-d);border:1px solid color-mix(in srgb,var(--green) 25%,var(--line))}
 .file--doc{background:color-mix(in srgb,var(--olive) 20%,var(--card));color:#6E7212;border-color:color-mix(in srgb,var(--olive) 40%,var(--line))}
-.doc h4{font-size:16px;line-height:1.32;margin:0}
+.doc h3{font-size:16px;line-height:1.32;margin:0;font-weight:800;letter-spacing:-.02em}
 .doc-meta{font-size:12.5px;color:var(--ink-3);margin-top:6px}
 .doc p{font-size:14px;color:var(--ink-2);margin:12px 0 18px}
 .doc .btn{margin-top:auto;align-self:flex-start;padding:10px 20px;font-size:14px}
@@ -261,10 +272,21 @@ section[id],main[id]{scroll-margin-top:84px}
 .doc-row:first-child{border-top:0}
 .doc-row:hover{background:color-mix(in srgb,var(--green) 6%,var(--card))}
 .doc-row .file{flex:0 0 38px;height:46px}
-.doc-row h4{font-size:15.5px;margin:0;line-height:1.3}
+.doc-row h3{font-size:15.5px;margin:0;line-height:1.3;font-weight:800;letter-spacing:-.02em}
 .doc-row .doc-meta{margin-top:3px}
 .dl{margin-left:auto;font-weight:800;font-size:13px;color:var(--green-d);white-space:nowrap}
 [data-theme="dark"] .dl{color:var(--olive)}
+
+/* ---------- faq ---------- */
+.faq{max-width:920px;margin-top:36px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 4px;cursor:pointer;font-weight:700;font-size:17px;line-height:1.35;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:0 0 auto;font-size:24px;line-height:1;color:var(--green-d);transition:transform .2s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+[data-theme="dark"] .faq summary::after{color:var(--olive)}
+.faq summary:hover{color:var(--green-d)}
+.faq .faq-a{padding:0 4px 22px;color:var(--ink-2);font-size:15.5px;max-width:72ch}
 
 /* ---------- form ---------- */
 .form-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
@@ -319,7 +341,7 @@ section[id],main[id]{scroll-margin-top:84px}
 .footer .logo-text b{color:#fff}
 .footer .logo-text span{color:#8C9484}
 .footer p{margin:14px 0 0;max-width:38ch;line-height:1.55}
-.footer h5{color:#fff;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:0 0 14px}
+.footer .footer-title{color:#fff;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:0 0 14px}
 .footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 .footer a{color:#A9B0A0;text-decoration:none}
 .footer a:hover{color:var(--olive)}
@@ -351,7 +373,7 @@ section[id],main[id]{scroll-margin-top:84px}
   .form-wrap{grid-template-columns:1fr;gap:32px}
   .contacts{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr 1fr}
-  .logo-img{height:40px}
+  .logo-visual{width:233px;height:40px}
   .nav{gap:16px}
   .nav a{font-size:12.5px;letter-spacing:.04em}
   .header .btn--primary{padding:11px 16px;font-size:14px}
@@ -366,22 +388,17 @@ section[id],main[id]{scroll-margin-top:84px}
   .logo{min-width:0}
   .header-actions{margin-left:auto;gap:6px}
   .header .btn--primary{display:none}
-  .logo-img{height:40px}
-  .header .icon-btn{width:38px;height:38px}
+  .logo-visual{width:233px;height:40px}
+  .header .icon-btn{width:44px;height:44px}
   .section{padding:72px 0}
   .hero{padding-top:96px}
   .mobile-cta{display:flex}
   body{padding-bottom:70px}
 }
 @media (max-width:640px){
-  .logo-img--light,.logo-img--dark,[data-theme="dark"] .logo-img--dark{display:none}
-  .logo-img--cl{display:block}
-  [data-theme="dark"] .logo-img--cl{display:none}
-  [data-theme="dark"] .logo-img--cd{display:block}
-  .logo-img{height:38px}
-  .footer .logo-img--cl,.footer .logo-img--cd{display:none}
-  .footer .logo-img--light{display:none}
-  .footer .logo-img--dark{display:block}
+  .logo-visual{width:137px;height:38px;background-image:url("logo-compact.webp")}
+  [data-theme="dark"] .logo-visual{background-image:url("logo-compact-dark.webp")}
+  .footer .logo-visual{width:123px;height:34px;background-image:url("logo-compact-dark.webp")}
   body{font-size:16.5px}
   .container{padding:0 18px}
   .stats{grid-template-columns:repeat(2,1fr)}
@@ -418,14 +435,11 @@ section[id],main[id]{scroll-margin-top:84px}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#about">Перейти к содержанию</a>
+<a class="skip-link" href="#top">Перейти к содержанию</a>
 <header class="header">
   <div class="container header-inner">
     <a class="logo" href="#top" aria-label="Фонд развития промышленности Омской области — на главную">
-      <img class="logo-img logo-img--light" src="logo.png" alt="ФРП Омской области" width="775" height="133">
-      <img class="logo-img logo-img--dark" src="logo-dark.png" alt="" aria-hidden="true" width="775" height="133">
-      <img class="logo-img logo-img--cl" src="logo-compact.png" alt="" aria-hidden="true" width="479" height="133">
-      <img class="logo-img logo-img--cd" src="logo-compact-dark.png" alt="" aria-hidden="true" width="479" height="133">
+      <span class="logo-visual" aria-hidden="true"></span>
     </a>
     <nav class="nav" id="nav" aria-label="Основная навигация">
       <a href="#about">О фонде</a>
@@ -446,9 +460,13 @@ section[id],main[id]{scroll-margin-top:84px}
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
+  <picture class="hero-bg" aria-hidden="true">
+    <source type="image/avif" srcset="hero-480.avif 480w, hero-800.avif 800w, hero-1200.avif 1200w, hero-1536.avif 1536w" sizes="100vw">
+    <source type="image/webp" srcset="hero-480.webp 480w, hero-800.webp 800w, hero-1200.webp 1200w, hero-1536.webp 1536w" sizes="100vw">
+    <img src="hero-1200.jpg" srcset="hero-480.jpg 480w, hero-800.jpg 800w, hero-1200.jpg 1200w, hero-1536.jpg 1536w" sizes="100vw" alt="" width="1536" height="1023" fetchpriority="high" decoding="async">
+  </picture>
   <div class="container">
     <div class="hero-tag">Омская область</div>
     <h1>Фонд развития промышленности <em>Омской области</em></h1>
@@ -534,12 +552,12 @@ section[id],main[id]{scroll-margin-top:84px}
     <h3 class="subhead reveal">Документы для вступления</h3>
     <div class="docs docs--2 reveal">
       <div class="doc">
-        <div class="doc-top"><span class="file file--doc">DOCX</span><div><h4>Анкета потенциального участника</h4><div class="doc-meta">18 КБ · редактируемый документ</div></div></div>
+        <div class="doc-top"><span class="file file--doc">DOCX</span><div><h3>Анкета потенциального участника</h3><div class="doc-meta">18 КБ · редактируемый документ</div></div></div>
         <p>Описание деятельности и кооперационных связей предприятия.</p>
         <a href="anketa.docx" download class="btn btn--ghost">Скачать</a>
       </div>
       <div class="doc">
-        <div class="doc-top"><span class="file file--doc">DOCX</span><div><h4>Соглашение о вступлении в кластер</h4><div class="doc-meta">42 КБ · редактируемый документ</div></div></div>
+        <div class="doc-top"><span class="file file--doc">DOCX</span><div><h3>Соглашение о вступлении в кластер</h3><div class="doc-meta">42 КБ · редактируемый документ</div></div></div>
         <p>Соглашение о совместной деятельности участников промышленного кластера.</p>
         <a href="soglashenie.docx" download class="btn btn--ghost">Скачать</a>
       </div>
@@ -568,39 +586,39 @@ section[id],main[id]{scroll-margin-top:84px}
     <div class="loan-grid reveal">
       <div class="loan loan--accent">
         <div class="badge badge--olive">Популярная</div>
-        <h4>Приоритетная продукция</h4>
+        <h3>Приоритетная продукция</h3>
         <div class="loan-rate">5%</div>
         <div class="loan-detail">от 10 до 100 млн ₽ · до 5 лет</div>
         <div class="loan-desc">Уровень поддержки: <em>региональный</em><br>Собственное софинансирование: <em>20%</em></div>
       </div>
       <div class="loan">
-        <h4>Производительность труда</h4>
+        <h3>Производительность труда</h3>
         <div class="loan-rate">3–5%</div>
         <div class="loan-detail">от 10 до 300 млн ₽ · до 5 лет</div>
         <div class="loan-desc">Уровень поддержки: <em>региональный, федеральный, совместный</em><br>Собственное софинансирование: <em>20%</em></div>
       </div>
       <div class="loan loan--accent">
         <div class="badge badge--olive">Популярная</div>
-        <h4>Проекты развития</h4>
+        <h3>Проекты развития</h3>
         <div class="loan-rate">3–5%</div>
         <div class="loan-detail">от 10 млн до 1 млрд ₽ · до 5 лет</div>
         <div class="loan-desc">Уровень поддержки: <em>региональный, федеральный, совместный</em><br>Собственное софинансирование: <em>20%</em></div>
       </div>
       <div class="loan">
-        <h4>Пищевая промышленность</h4>
+        <h3>Пищевая промышленность</h3>
         <div class="loan-rate">5%</div>
         <div class="loan-detail">от 5 до 50 млн ₽ · до 5 лет</div>
         <div class="loan-desc">Уровень поддержки: <em>региональный</em><br>Собственное софинансирование: <em>20%</em></div>
       </div>
       <div class="loan loan--accent">
         <div class="badge">Лучшая ставка</div>
-        <h4>Поддержка участников промышленного кластера</h4>
+        <h3>Поддержка участников промышленного кластера</h3>
         <div class="loan-rate">1%</div>
         <div class="loan-detail">от 5 до 20 млн ₽ · до 3 лет</div>
         <div class="loan-desc">Уровень поддержки: <em>региональный</em><br>Собственное софинансирование: <em>20%</em></div>
       </div>
       <div class="loan">
-        <h4>Ответственный инвестор</h4>
+        <h3>Ответственный инвестор</h3>
         <div class="loan-rate">1–5%</div>
         <div class="loan-detail">от 5 до 30 млн ₽ · до 5 лет</div>
         <div class="loan-desc">Уровень поддержки: <em>региональный</em><br>Собственное софинансирование: <em>20%</em></div>
@@ -636,19 +654,19 @@ section[id],main[id]{scroll-margin-top:84px}
     <div class="news-grid reveal">
       <a class="news-card" href="https://t.me/frpoo55" target="_blank" rel="noopener">
         <div class="news-date">Июнь 2026</div>
-        <h4>Запуск новых программ поддержки</h4>
+        <h3>Запуск новых программ поддержки</h3>
         <p>Фонд расширяет линейку программ льготного финансирования для участников промышленных кластеров.</p>
         <span class="news-more">Читать в Telegram →</span>
       </a>
       <a class="news-card" href="https://t.me/frpoo55" target="_blank" rel="noopener">
         <div class="news-date">Май 2026</div>
-        <h4>14-й кластер Омской области</h4>
+        <h3>14-й кластер Омской области</h3>
         <p>В реестр промышленных кластеров включено новое объединение предприятий радиоэлектронной промышленности.</p>
         <span class="news-more">Читать в Telegram →</span>
       </a>
       <a class="news-card" href="https://t.me/frpoo55" target="_blank" rel="noopener">
         <div class="news-date">Апрель 2026</div>
-        <h4>40 импортозамещающих проектов</h4>
+        <h3>40 импортозамещающих проектов</h3>
         <p>Предприятия Омской области реализуют проекты по созданию отечественных компонентов для промышленности.</p>
         <span class="news-more">Читать в Telegram →</span>
       </a>
@@ -683,30 +701,78 @@ section[id],main[id]{scroll-margin-top:84px}
       <div class="doc-list reveal">
         <a class="doc-row" href="ustav.pdf" download>
           <span class="file">PDF</span>
-          <div><h4>Устав Фонда</h4><div class="doc-meta">PDF · учредительный документ</div></div>
+          <div><h3>Устав Фонда</h3><div class="doc-meta">PDF · учредительный документ</div></div>
           <span class="dl">Скачать ↓</span>
         </a>
         <a class="doc-row" href="rasporyazhenie.pdf" download>
           <span class="file">PDF</span>
-          <div><h4>Распоряжение о деятельности Фонда</h4><div class="doc-meta">PDF · нормативный акт</div></div>
+          <div><h3>Распоряжение о деятельности Фонда</h3><div class="doc-meta">PDF · нормативный акт</div></div>
           <span class="dl">Скачать ↓</span>
         </a>
         <a class="doc-row" href="svidetelstvo.pdf" download>
           <span class="file">PDF</span>
-          <div><h4>Свидетельство о регистрации Фонда</h4><div class="doc-meta">PDF · регистрационные сведения</div></div>
+          <div><h3>Свидетельство о регистрации Фонда</h3><div class="doc-meta">PDF · регистрационные сведения</div></div>
           <span class="dl">Скачать ↓</span>
         </a>
         <a class="doc-row" href="anketa.docx" download>
           <span class="file file--doc">DOCX</span>
-          <div><h4>Анкета потенциального участника кластера</h4><div class="doc-meta">DOCX · заполняется предприятием</div></div>
+          <div><h3>Анкета потенциального участника кластера</h3><div class="doc-meta">DOCX · заполняется предприятием</div></div>
           <span class="dl">Скачать ↓</span>
         </a>
         <a class="doc-row" href="soglashenie.docx" download>
           <span class="file file--doc">DOCX</span>
-          <div><h4>Соглашение о вступлении в кластер</h4><div class="doc-meta">DOCX · форма соглашения</div></div>
+          <div><h3>Соглашение о вступлении в кластер</h3><div class="doc-meta">DOCX · форма соглашения</div></div>
           <span class="dl">Скачать ↓</span>
         </a>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="kicker">Вопросы и ответы</div>
+      <h2 class="section-title">Частые <span>вопросы</span></h2>
+      <p class="lead">Коротко о том, как устроены займы и вступление в кластер. Если нужного ответа нет — позвоните или оставьте заявку, мы уточним.</p>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Кто может получить льготный займ?</summary>
+        <div class="faq-a">Займы предоставляются промышленным предприятиям, зарегистрированным в Омской области. Требования зависят от программы: часть программ доступна только участникам промышленных кластеров, остальные — предприятиям соответствующей отрасли. Перед подачей заявки фонд проверяет соответствие условиям.</div>
+      </details>
+      <details>
+        <summary>Какие ставки по программам?</summary>
+        <div class="faq-a">Ставка составляет от 1% до 5% годовых в зависимости от программы. Минимальная ставка 1% действует для участников промышленного кластера, 3–5% — для программ «Производительность труда» и «Проекты развития».</div>
+      </details>
+      <details>
+        <summary>Какие суммы и сроки доступны?</summary>
+        <div class="faq-a">Сумма займа — от 5 млн до 1 млрд рублей, срок — до 5 лет, инвестиционный период — от 2 до 3 лет. Конкретные параметры зависят от выбранной программы.</div>
+      </details>
+      <details>
+        <summary>Нужно ли собственное софинансирование?</summary>
+        <div class="faq-a">Да, по всем действующим программам предусмотрено собственное софинансирование в размере 20%.</div>
+      </details>
+      <details>
+        <summary>Можно ли получить займ без участия в кластере?</summary>
+        <div class="faq-a">Да. Большинство программ доступны предприятиям вне кластера. Участие в промышленном кластере открывает доступ к отдельной программе со ставкой 1%.</div>
+      </details>
+      <details>
+        <summary>Как вступить в промышленный кластер?</summary>
+        <div class="faq-a">Нужно заполнить анкету потенциального участника и подписать соглашение о вступлении в кластер. Оба документа доступны на сайте в разделе «Документы». После этого фонд включает предприятие в работу кластера.</div>
+      </details>
+      <details>
+        <summary>Какие документы нужны для займа?</summary>
+        <div class="faq-a">Заявка, бизнес-план проекта, финансовая модель и сведения о предприятии. Точный перечень зависит от программы и формируется после консультации с фондом.</div>
+      </details>
+      <details>
+        <summary>Сколько рассматривается заявка?</summary>
+        <div class="faq-a">Срок рассмотрения зависит от программы и сложности проекта. После получения заявки фонд сообщает ориентир и при необходимости запрашивает уточнения.</div>
+      </details>
+      <details>
+        <summary>Консультация платная?</summary>
+        <div class="faq-a">Нет. Консультации по программам, подбору займа и вступлению в кластер проводятся бесплатно.</div>
+      </details>
     </div>
   </div>
 </section>
@@ -772,7 +838,7 @@ section[id],main[id]{scroll-margin-top:84px}
 
         <label class="consent">
           <input type="checkbox" name="consent" value="Да" required>
-          <span>Согласен на обработку персональных данных в соответствии с <a href="privacy.html">политикой обработки персональных данных</a></span>
+          <span>Я даю согласие Фонду развития промышленности Омской области на обработку моих персональных данных (ФИО, телефон, email, наименование предприятия, комментарий) в целях рассмотрения заявки и обратной связи на условиях <a href="privacy.html">политики обработки персональных данных</a>. Согласие можно отозвать по адресу <a href="mailto:frpoo@omskportal.ru">frpoo@omskportal.ru</a>.</span>
         </label>
         <button type="submit" class="btn btn--primary">Отправить заявку</button>
         <p class="form-note">Нажимая «Отправить заявку», вы подтверждаете, что ознакомились с политикой обработки персональных данных.</p>
@@ -829,16 +895,13 @@ section[id],main[id]{scroll-margin-top:84px}
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="logo" href="#top">
-          <img class="logo-img logo-img--light" src="logo.png" alt="ФРП Омской области" width="775" height="133">
-          <img class="logo-img logo-img--dark" src="logo-dark.png" alt="" aria-hidden="true" width="775" height="133">
-          <img class="logo-img logo-img--cl" src="logo-compact.png" alt="" aria-hidden="true" width="479" height="133">
-          <img class="logo-img logo-img--cd" src="logo-compact-dark.png" alt="" aria-hidden="true" width="479" height="133">
+        <a class="logo" href="#top" aria-label="ФРП Омской области — на главную">
+          <span class="logo-visual" aria-hidden="true"></span>
         </a>
         <p>Содействие развитию промышленного потенциала, поддержка кластерных инициатив и импортозамещающих проектов Омской области.</p>
       </div>
       <div>
-        <h5>Разделы</h5>
+        <h2 class="footer-title">Разделы</h2>
         <ul>
           <li><a href="#about">О фонде</a></li>
           <li><a href="#clusters">Кластеры</a></li>
@@ -847,7 +910,7 @@ section[id],main[id]{scroll-margin-top:84px}
         </ul>
       </div>
       <div>
-        <h5>Контакты</h5>
+        <h2 class="footer-title">Контакты</h2>
         <ul>
           <li><a href="tel:+738127790679">8 (3812) 79-06-79</a></li>
           <li><a href="mailto:frpoo@omskportal.ru">frpoo@omskportal.ru</a></li>
@@ -858,33 +921,76 @@ section[id],main[id]{scroll-margin-top:84px}
     </div>
     <div class="footer-bottom">
       <span>© 2026 Фонд развития промышленности Омской области</span>
-      <span><a href="privacy.html">Политика обработки персональных данных</a></span>
+      <span>Обновлено 07.12.2026 · <a href="privacy.html">Политика обработки персональных данных</a></span>
     </div>
   </div>
 </footer>
 
 <a class="back-versions" id="backVersions" href="preview.html">← Все версии</a>
-<div class="mobile-cta">
+<nav class="mobile-cta" aria-label="Быстрые действия">
   <a href="tel:+738127790679" class="btn btn--ghost">Позвонить</a>
   <a href="#join-form" class="btn btn--primary">Оставить заявку</a>
-</div>
+</nav>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Фонд развития промышленности Омской области",
-  "alternateName": "ФРП Омской области",
-  "url": "https://achepurnov.github.io/fond-omsk/",
-  "email": "frpoo@omskportal.ru",
-  "telephone": "+7-3812-79-06-79",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Красный Путь, 109",
-    "addressLocality": "Омск",
-    "addressCountry": "RU"
-  },
-  "sameAs": ["https://t.me/frpoo55"]
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://achepurnov.github.io/fond-omsk/#organization",
+      "name": "Фонд развития промышленности Омской области",
+      "legalName": "Фонд развития промышленности Омской области",
+      "alternateName": "ФРП Омской области",
+      "url": "https://achepurnov.github.io/fond-omsk/",
+      "logo": "https://achepurnov.github.io/fond-omsk/logo.png",
+      "image": "https://achepurnov.github.io/fond-omsk/og-image-1200x630.jpg",
+      "email": "frpoo@omskportal.ru",
+      "telephone": "+7-3812-79-06-79",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "644000",
+        "addressRegion": "Омская область",
+        "addressLocality": "Омск",
+        "streetAddress": "ул. Красный Путь, 109",
+        "addressCountry": "RU"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+7-3812-79-06-79",
+        "email": "frpoo@omskportal.ru",
+        "contactType": "customer service",
+        "availableLanguage": "ru"
+      },
+      "sameAs": [
+        "https://t.me/frpoo55",
+        "https://max.ru/join/9_L_qIuc81rgnyjQBVOCmWCaQEt7dK3in64V4uVPN5g"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://achepurnov.github.io/fond-omsk/#website",
+      "url": "https://achepurnov.github.io/fond-omsk/",
+      "name": "ФРП Омской области",
+      "inLanguage": "ru-RU",
+      "publisher": {"@id": "https://achepurnov.github.io/fond-omsk/#organization"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://achepurnov.github.io/fond-omsk/index-v4.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Кто может получить льготный займ?","acceptedAnswer":{"@type":"Answer","text":"Займы предоставляются промышленным предприятиям, зарегистрированным в Омской области. Требования зависят от программы: часть программ доступна только участникам промышленных кластеров, остальные — предприятиям соответствующей отрасли. Перед подачей заявки фонд проверяет соответствие условиям."}},
+        {"@type":"Question","name":"Какие ставки по программам?","acceptedAnswer":{"@type":"Answer","text":"Ставка составляет от 1% до 5% годовых в зависимости от программы. Минимальная ставка 1% действует для участников промышленного кластера, 3–5% — для программ «Производительность труда» и «Проекты развития»."}},
+        {"@type":"Question","name":"Какие суммы и сроки доступны?","acceptedAnswer":{"@type":"Answer","text":"Сумма займа — от 5 млн до 1 млрд рублей, срок — до 5 лет, инвестиционный период — от 2 до 3 лет. Конкретные параметры зависят от выбранной программы."}},
+        {"@type":"Question","name":"Нужно ли собственное софинансирование?","acceptedAnswer":{"@type":"Answer","text":"Да, по всем действующим программам предусмотрено собственное софинансирование в размере 20%."}},
+        {"@type":"Question","name":"Можно ли получить займ без участия в кластере?","acceptedAnswer":{"@type":"Answer","text":"Да. Большинство программ доступны предприятиям вне кластера. Участие в промышленном кластере открывает доступ к отдельной программе со ставкой 1%."}},
+        {"@type":"Question","name":"Как вступить в промышленный кластер?","acceptedAnswer":{"@type":"Answer","text":"Нужно заполнить анкету потенциального участника и подписать соглашение о вступлении в кластер. Оба документа доступны на сайте в разделе «Документы». После этого фонд включает предприятие в работу кластера."}},
+        {"@type":"Question","name":"Какие документы нужны для займа?","acceptedAnswer":{"@type":"Answer","text":"Заявка, бизнес-план проекта, финансовая модель и сведения о предприятии. Точный перечень зависит от программы и формируется после консультации с фондом."}},
+        {"@type":"Question","name":"Сколько рассматривается заявка?","acceptedAnswer":{"@type":"Answer","text":"Срок рассмотрения зависит от программы и сложности проекта. После получения заявки фонд сообщает ориентир и при необходимости запрашивает уточнения."}},
+        {"@type":"Question","name":"Консультация платная?","acceptedAnswer":{"@type":"Answer","text":"Нет. Консультации по программам, подбору займа и вступлению в кластер проводятся бесплатно."}}
+      ]
+    }
+  ]
 }
 </script>
 
@@ -893,11 +999,15 @@ section[id],main[id]{scroll-margin-top:84px}
   var root=document.documentElement;
   var burger=document.getElementById('burger');
   var nav=document.getElementById('nav');
-  function closeNav(){nav.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  function closeNav(){nav.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Открыть меню');}
   burger.addEventListener('click',function(){
     var open=nav.classList.toggle('open');
     burger.classList.toggle('open',open);
     burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&nav.classList.contains('open')){closeNav();burger.focus();}
   });
   document.querySelectorAll('a[href^="#"]').forEach(function(a){
     a.addEventListener('click',function(e){
@@ -936,6 +1046,7 @@ section[id],main[id]{scroll-margin-top:84px}
       frame.loading='lazy';
       frame.referrerPolicy='no-referrer-when-downgrade';
       var wrap=document.getElementById('mapWrap');
+      frame.addEventListener('load',function(){frame.focus();});
       wrap.appendChild(frame);
       document.getElementById('mapPh').remove();
     });
