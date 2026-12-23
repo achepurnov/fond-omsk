@@ -1,6 +1,11 @@
 User-agent: *
 Allow: /
 Disallow: /fond-omsk/preview.html
+Disallow: /fond-omsk/index-old.html
+Disallow: /fond-omsk/index-v1-final.html
+Disallow: /fond-omsk/index-v2.html
+Disallow: /fond-omsk/index-v3.html
+Disallow: /fond-omsk/index-v4.html
 Disallow: /fond-omsk/v2.html
 Disallow: /fond-omsk/v3.html
 
